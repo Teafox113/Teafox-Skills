@@ -1,0 +1,4 @@
+interface:
+  display_name: "Teafox 技術選型"
+  short_description: "查詢 Teafox 技術庫，比較現有方案、替代工具與最小驗證步驟"
+  default_prompt: "請用 $technology-selection 查閱 Teafox 技術庫，依目前專案限制比較實作方案。"

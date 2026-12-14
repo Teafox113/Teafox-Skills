@@ -7,6 +7,12 @@
 | 技能 | 可以這樣說 | 執行條件 |
 | --- | --- | --- |
 | [version-backup](skills/version-backup/SKILL.md) | 修改前備份這個專案，完成後比對兩版。 | Python 3.12+，Git 專案另需 Git |
+| [technology-selection](skills/technology-selection/SKILL.md) | 比較現有技術與替代方案，列出一個能改變決策的測試。 | Teafox 技術庫或離線單檔 |
+| [app-project-init](skills/app-project-init/SKILL.md) | 在獨立資料夾建立 App，實測第一條操作流程。 | 依專案技術棧 |
+| [project-handoff](skills/project-handoff/SKILL.md) | 記錄尚未提交的改動，讓下一個對話接續工作。 | 專案讀寫權限 |
+| [app-release-check](skills/app-release-check/SKILL.md) | 驗收這版，列出哪些項目還沒測。 | 可測試的建置產物 |
+| [friend-playtest-deploy](skills/friend-playtest-deploy/SKILL.md) | 檢查靜態試玩包，先不要上傳。 | Python 3.12+，發布需有授權主機 |
+| [technology-library-update](skills/technology-library-update/SKILL.md) | 將這次實測補進技術庫並驗證索引。 | 技術庫工作副本、Python 與 Git |
 
 ## 使用方式
 

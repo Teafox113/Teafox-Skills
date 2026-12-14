@@ -1,0 +1,4 @@
+interface:
+  display_name: "Teafox 技術庫維護"
+  short_description: "把驗證過的經驗整理為有來源的技術卡，重建目錄並核對一致性"
+  default_prompt: "請用 $technology-library-update 把本次驗證結果更新到 Teafox 技術庫並執行回歸測試。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "專案交接與接續"
+  short_description: "記錄目前版本、驗證範圍及下一步，讓新對話能直接接續專案"
+  default_prompt: "請用 $project-handoff 整理目前專案的進度與下次可以執行的驗證步驟。"

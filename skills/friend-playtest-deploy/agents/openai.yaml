@@ -1,0 +1,4 @@
+interface:
+  display_name: "朋友試玩發布"
+  short_description: "檢查靜態網頁與遊戲的輸出範圍，在獲准後部署並驗證朋友能開啟的網址"
+  default_prompt: "請用 $friend-playtest-deploy 檢查目前遊戲的試玩版，依指定的分享範圍發布並驗證連結。"

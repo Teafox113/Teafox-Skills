@@ -1,0 +1,4 @@
+interface:
+  display_name: "獨立 App 專案初始化"
+  short_description: "替新 App 選擇獨立目錄、建立能啟動的最小版本與驗收流程"
+  default_prompt: "請用 $app-project-init 把新構想做成可本機執行的獨立專案。"

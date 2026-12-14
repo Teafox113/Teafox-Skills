@@ -1,0 +1,4 @@
+interface:
+  display_name: "App 發布前檢查"
+  short_description: "針對待交付版本核對建置、實測、資料保存與打包範圍，產出驗收結果"
+  default_prompt: "請用 $app-release-check 檢查準備交付的版本並列出未通過與未驗證的項目。"
