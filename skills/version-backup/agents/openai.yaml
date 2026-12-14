@@ -1,0 +1,4 @@
+interface:
+  display_name: "Teafox 版本備份"
+  short_description: "為本機專案建立增量還原點、比對檔案差異並驗證還原結果"
+  default_prompt: "請用 $version-backup 在修改前備份目前專案並驗證還原點。"

@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.teafox-backups/
+*.sqlite*
+.env*
+.venv/
+*.pem
+*.key
+*.log
+.DS_Store
